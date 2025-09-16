@@ -37,7 +37,7 @@ import {Create_Review_Action} from '../../../redux/action/CreateReviewAction';
 import {Update_Review_Action} from '../../../redux/action/UpdateReviewAction';
 import {Cart_Action} from '../../../redux/action/CartAction';
 import {Get_Cart_Action} from '../../../redux/action/GetCartAction';
-import images from '../../../images';
+import images from '../../../assets/images';
 import {Get_Token_Action} from '../../../redux/action/GetTokenAction';
 import { Create_Wishlist_Action } from '../../../redux/action/CreateWishlistAction';
 import { Get_Wishlist_Action } from '../../../redux/action/GetWishListAction';

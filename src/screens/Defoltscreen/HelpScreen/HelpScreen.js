@@ -9,6 +9,7 @@ import {useTranslation} from "react-i18next";
 import {useTheme} from '@react-navigation/native';
 import { useSelector } from "react-redux";
 import { RouteName } from "../../../routes";
+import images from '../../../index';
 
 const HelpScreen = (props) => {
   const {navigation} = props;
@@ -42,7 +43,8 @@ const HelpScreen = (props) => {
                 <Text style={HelpScreenStyles.webName}>{SettingData.website_name}</Text>
                   <Image
                     style={HelpScreenStyles.logo}
-                    source={{uri : SettingData.logo_url}}
+                    // source={{uri : SettingData.logo_url}}
+                    source={images.logo}
                   />
                   <Text style={HelpScreenStyles.address}>{SettingData.address}</Text>
                   <View>

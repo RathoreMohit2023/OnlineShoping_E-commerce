@@ -23,6 +23,7 @@ import VectorIcon from '../../../components/commoncomponets/VectoreIcons';
 import Input from '../../../components/commoncomponets/Input';
 import ConfirmationAlert from '../../../components/commoncomponets/ConfirmationAlert';
 import Spacing from '../../../components/commoncomponets/Spacing';
+import { ScrollView } from 'react-native-virtualized-view';
 
 const SignUpScreen = props => {
   const { t } = useTranslation();
@@ -156,7 +157,7 @@ const SignUpScreen = props => {
   };
 
   return (
-    <View style={LoginScreenStyles.tabminview}>
+    <ScrollView style={LoginScreenStyles.tabminview}>
       <View style={[LoginScreenStyles.flexrowtwxtandgoogle, LoginScreenStyles.padH20]}>
         <View>
           <Text style={LoginScreenStyles.registertextstyle}>{t("Signup_Label")}</Text>
@@ -295,7 +296,7 @@ const SignUpScreen = props => {
         buttonminview={LoginScreenStyles.centerBtn}
       />
      
-    </View>
+    </ScrollView>
   );
 };
 

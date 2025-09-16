@@ -8,7 +8,7 @@ import { useNavigation, useTheme } from '@react-navigation/native';
 import { useDispatch, useSelector } from 'react-redux';
 import { Get_Token_Action } from '../../../redux/action/GetTokenAction';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import images from '../../../images';
+import images from '../../../assets/images';
 import Input from '../../../components/commoncomponets/Input'
 import VectorIcon from '../../../components/commoncomponets/VectoreIcons';
 import Buttons from '../../../components/commoncomponets/Button';

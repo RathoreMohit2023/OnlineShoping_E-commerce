@@ -1,6 +1,6 @@
 const images = {
   splashscreenlogo_set_image: require('./Hundred.png'),
-  AppLogo: require('../images/myApplogo.png'),
+  logo: require('./my_app_logo.png'),
   WlcomeAppLogo: require('./Hundred.png'),
   Googleimg_set: require('./googleicon.png'),
   TrackOrderItemImg: require('./Hundred.png'),
@@ -29,7 +29,7 @@ const images = {
 
   updateImg: require('./update.png'),
 
-  appLogo : require('./AppLogo.jpg'),
+  // appLogo : require('./AppLogo.jpg'),
   avatarLogo : require('./user.png'),
 
 

@@ -13,7 +13,7 @@ import Spacing from "../../../components/commoncomponets/Spacing";
 import ConfirmationAlert from "../../../components/commoncomponets/ConfirmationAlert";
 import { ScrollView } from 'react-native-virtualized-view';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import images from "../../../images";
+import images from "../../../assets/images";
 import { Create_Wishlist_Action } from "../../../redux/action/CreateWishlistAction";
 import { Get_Wishlist_Action } from "../../../redux/action/GetWishListAction";
 import { Delete_Wishlist_Action } from "../../../redux/action/DeleteWishlistAction";

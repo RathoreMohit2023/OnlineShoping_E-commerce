@@ -16,7 +16,7 @@ import moment from 'moment';
 import VectorIcon from '../commoncomponets/VectoreIcons';
 import {RouteName} from '../../routes';
 import {Delivery_Url} from '../../redux/NWConfig';
-import images from '../../images';
+import images from '../../assets/images';
 import {useDispatch} from 'react-redux';
 import {Cancel_Order_Action} from '../../redux/action/CancelOrderAction';
 import {Get_Order_Action} from '../../redux/action/GetOrderAction';

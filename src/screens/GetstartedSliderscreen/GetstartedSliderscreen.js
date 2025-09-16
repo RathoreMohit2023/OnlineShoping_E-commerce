@@ -6,7 +6,7 @@ import { RouteName } from '../../routes';
 import { SH } from '../../utils';
 import { useTranslation } from "react-i18next";
 import { useTheme } from '@react-navigation/native';
-import images from '../../images';
+import images from '../../assets/images';
 import LottieView from 'lottie-react-native';
 import Buttons from '../../components/commoncomponets/Button';
 

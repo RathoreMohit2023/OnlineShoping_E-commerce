@@ -114,7 +114,7 @@ const PaymentModal = ({
                 style={styles.successImage}
               /> */}
               <LottieView
-                source={require('../../images/LottieAnimation/payment-success.json')}
+                source={require('../../assets/images/LottieAnimation/payment-success.json')}
                 autoPlay
                 loop={false}
                 style={styles.successImage}

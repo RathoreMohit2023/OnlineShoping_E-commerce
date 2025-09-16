@@ -71,9 +71,17 @@ const CustomSidebarMenu = props => {
             //   width={80}
             //   height={80}
             // />
-            <Image resizeMode="cover" source={images.AppLogo} style={{width: 100, height: 100}}/>
+            <Image resizeMode="cover" 
+            source={require("../../assets/images/my_app_logo.png")}
+            // source={images.logo} 
+            style={{width: 100, height: 100}}/>
+              // <Image style={{width: 100, height: 100}} resizeMode="cover" source={require("../../../../src/images/myApplogo.png")} />
           ) : (
-            <Image resizeMode="cover" source={images.AppLogo} style={{width: 100, height: 100}}/>
+            // <Image resizeMode="cover" source={images.AppLogo} style={{width: 100, height: 100}}/>
+            <Image style={{width: 100, height: 100}} resizeMode="cover" 
+            source={require("../../assets/images/my_app_logo.png")}
+            // source={images.logo} 
+            />
           )}
         </View>
         <TouchableOpacity

@@ -33,9 +33,15 @@ const LoginRegistration = (props) => {
             <View style={LoginScreenStyles.minviewsigninscreen}>
               <View style={LoginScreenStyles.whiteboxshadow}>
                 {
-                  SettingData && SettingData.logo_url ? <View style={LoginScreenStyles.setimagviewlogin}>
-                  {/* <Image style={LoginScreenStyles.imagesetus} resizeMode="contain" source={{uri : SettingData?.logo_url}} /> */}
-                  <Image style={LoginScreenStyles.imagesetus} resizeMode="contain" source={images.AppLogo} />
+                  SettingData  ? 
+                  <View style={LoginScreenStyles.setimagviewlogin}>
+                  <Image style={LoginScreenStyles.imagesetus} resizeMode="contain" 
+                  source={images.logo}
+                  
+                  // source =  { {uri: SettingData.logo} }
+                            
+                  />
+                  {/* <Image style={LoginScreenStyles.imagesetus} resizeMode="contain" source={require("../../../assets/images/myapplogo.png")} /> */}
                   {/* <LottieView 
                     autoPlay={true}
                     loop={true}
@@ -43,7 +49,12 @@ const LoginRegistration = (props) => {
                     speed={0.5}
                   /> */}
                 </View> :  <View style={LoginScreenStyles.setimagviewlogin}>
-                  <Image style={LoginScreenStyles.imagesetus} resizeMode="contain" source={images.AppLogo} />
+                  {/* <Image style={LoginScreenStyles.imagesetus} resizeMode="contain" 
+                  source={images.logo} 
+                  // source =  { {uri: SettingData.logo} }
+                  />  */}
+                 
+                   <Image style={LoginScreenStyles.imagesetus} resizeMode="contain" source={require("../../../assets/images/my_app_logo.png")} />
                   {/* <LottieView 
                     autoPlay={true}
                     loop={true}

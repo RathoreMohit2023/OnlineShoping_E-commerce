@@ -17,7 +17,7 @@ import { useTheme, useNavigation } from "@react-navigation/native";
 import  AllBookMarkFlatFun  from "../../../components/FlatListRender/AllBookMark";
 import Spacing from "../../../components/commoncomponets/Spacing";
 import ConfirmationAlert from "../../../components/commoncomponets/ConfirmationAlert";
-import images from "../../../images";
+import images from "../../../assets/images";
 import { ScrollView } from "react-native-virtualized-view";
 import { Get_Wishlist_Action } from "../../../redux/action/GetWishListAction";
 import CommonLoader from "../../../components/commoncomponets/CommonLoader";

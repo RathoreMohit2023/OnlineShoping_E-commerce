@@ -19,7 +19,7 @@ import { useDispatch, useSelector } from 'react-redux';
 import { Post_Address_Action } from '../../redux/action/CreateAddressAction';
 import { Get_Address_Action } from '../../redux/action/GetAdressAction';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import images from '../../images';
+import images from '../../assets/images';
 
 
 const AddNewAddress = (props) => {

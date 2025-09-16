@@ -1,7 +1,7 @@
 import React, { useMemo } from "react";
 import {View, Text, ScrollView, KeyboardAvoidingView, Image} from "react-native";
 import { TrackOrderScreen } from "../../../styles";
-import images from "../../../images";
+import images from "../../../assets/images";
 import { useTranslation } from 'react-i18next';
 import { useNavigation, useTheme } from '@react-navigation/native';
 import AppHeader from "../../../components/commoncomponets/AppHeader";

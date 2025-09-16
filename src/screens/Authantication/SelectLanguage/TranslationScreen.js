@@ -10,7 +10,7 @@ import VectorIcon from '../../../components/commoncomponets/VectoreIcons';
 import Buttons from '../../../components/commoncomponets/Button';
 import ModalLanguage, { LanguageDropdownDataArray } from '../../../components/commoncomponets/ModalLanguage';
 
-const languageAnimation = require('../../../images/LottieAnimation/languageanimation.json');
+const languageAnimation = require('../../../assets/images/LottieAnimation/languageanimation.json');
 
 const Translation = (props) => {
   const { navigation } = props;

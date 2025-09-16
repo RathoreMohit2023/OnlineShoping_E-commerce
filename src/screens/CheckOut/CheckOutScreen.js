@@ -24,7 +24,7 @@ import { useSelector, useDispatch } from "react-redux";
 import { price_symbol_action } from "../../redux/action/CommonAction";
 import {SF, SH} from "../../utils";
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import images from "../../images";
+import images from "../../assets/images";
 import { Create_Order_Action } from "../../redux/action/CreateOrderAction";
 import { Get_Order_Action } from "../../redux/action/GetOrderAction";
 // import CommonLoader from "../../components/commoncomponets/CommonLoader";
@@ -35,7 +35,7 @@ import { Get_Address_Action } from "../../redux/action/GetAdressAction";
 // import PhonePePaymentSDK from 'react-native-phonepe-pg'
 
 import { useStripe } from "@stripe/stripe-react-native";
-import { line } from "d3-shape";
+
 
 
 const Delivery_Charges = 40;
